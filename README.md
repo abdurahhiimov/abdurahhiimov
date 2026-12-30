@@ -39,8 +39,8 @@ A student sends an assignment as text or a photo and gets a finished, fully dime
 
 **Estate platform.** Selling everything in a house involves three sides: the family that needs it done, the company that runs the sale, and the buyers, from neighbors to auction people to someone hunting for one odd lamp. The platform sits in the middle and makes it simple for all three.
 
-**Social app.** A Telegram mini app for the Russian-speaking market that puts strangers at one dinner table. Dating apps turned into a market of faces, so this one matches people by personality, interests, views and taste in music. You come for dinner and maybe leave with a friend, a business partner or a relationship.
+**Social app.** A Telegram mini app that puts strangers at one dinner table. Dating apps turned into a market of faces, so this one matches people by personality, interests, views, and taste in various subjects like music, movies, passions, hobbies, etc. You come for dinner and maybe leave with a friend, a business partner, or a relationship.
 
----
+--- 
 
 Most of my code is private. If you want to see how something works, [message me on LinkedIn](https://www.linkedin.com/in/azizabdurah) and I'll walk you through it.
