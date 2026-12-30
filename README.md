@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Aziz Abdurahimov. I find gaps and build what should already exist."></picture>
 
-I come from development bank consulting, six years of projects. Separately from that, I worked on compliance, anti-money-laundering policy and governance. I have an MBA in finance and I'm pursuing a master's in applied finance.
+I come from consulting: six years of management and development bank projects, for private companies and international financial institutions. Separately from that, I worked on compliance, AML and corporate governance. I have an MBA in finance and I'm pursuing a master's in applied finance.
 
 I also have a bad habit of noticing gaps and just building something that probably should have existed already. Someone says "why is there no tool for this?", I go and check, and if there really isn't one, I make it. Some of it is for my own pleasure, some is for other people, and some of it turns into a business.
 
